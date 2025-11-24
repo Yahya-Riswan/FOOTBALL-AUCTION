@@ -9,35 +9,37 @@ const TEAMS = [
   { name: "Nadan Strickers", logo: "/team/3.png" }
 ];
 
-const STARTING_BALANCE = 3000;
+const STARTING_BALANCE = 2000;
 const INCREMENT = 50;
 
 const SAMPLE_PLAYERS = [
-  { id: 1, name: "Muhammed Nabeel", position: "Defender", basePrice: 100, img: "cards/nabeel.jpeg" },
-  { id: 2, name: "Moideen fahad", position: "Defender", basePrice: 100, img: "cards/moideen.jpeg" },
-  { id: 3, name: "adhil ek", position: "Striker / Midfielder", basePrice: 100, img: "cards/adhil EK.jpeg" },
-  { id: 4, name: "Ajal", position: "Striker / Midfielder", basePrice: 100, img: "cards/ajal.jpeg" },
-  { id: 5, name: "Rinshad", position: "Defender", basePrice: 100, img: "cards/rinshad.jpeg" },
-  { id: 6, name: "muhammed yasar", position: "Defender", basePrice: 100, img: "cards/yasar.jpeg" },
-  { id: 7, name: "Anshif", position: "Striker / Midfielder", basePrice: 100, img: "cards/anshif.jpeg" },
-  { id: 8, name: "sinan", position: "Striker / Midfielder", basePrice: 100, img: "cards/sinan.jpeg" },
-  { id: 9, name: "dilshad", position: "Defender", basePrice: 100, img: "cards/dilshad.jpeg" },
-  { id: 10, name: "Arshad", position: "Striker / Midfielder", basePrice: 100, img: "cards/arshad.jpeg" },
-  { id: 12, name: "Muhammed Shibil", position: "Striker / Midfielder", basePrice: 100, img: "cards/shibil.jpeg" },
-  { id: 13, name: "Adhil", position: "Defender", basePrice: 100, img: "cards/adhil.jpeg" },
-  { id: 14, name: "Muhammed Nafih", position: "Defender", basePrice: 100, img: "cards/nafih.jpeg" },
-  { id: 15, name: "ridhan km", position: "Striker / Midfielder", basePrice: 100, img: "cards/ridhan.jpeg" },
-  { id: 16, name: "Shamil", position: "Defender", basePrice: 100, img: "cards/shamil.jpeg" },
-  { id: 17, name: "jasil", position: "Striker / Midfielder", basePrice: 100, img: "cards/jasil.jpeg" },
-  { id: 18, name: "Mohammed Shibili M", position: "Defender", basePrice: 100, img: "cards/shibil M.jpeg" },
-  { id: 19, name: "Jifu jifrin", position: "Striker / Midfielder", basePrice: 100, img: "cards/jifrin.jpeg" },
-  { id: 20, name: "Sharath sree", position: "Striker / Midfielder", basePrice: 100, img: "cards/sharath.jpeg" },
-  { id: 22, name: "Muhammed Sinan A", position: "Goal Keeper", basePrice: 100, img: "cards/sinan_goal.jpeg" },
-  { id: 24, name: "Fibin", position: "Striker / Midfielder", basePrice: 100, img: "cards/fibin.jpeg" },
-  { id: 25, name: "Anandhu", position: "Striker / Midfielder", basePrice: 100, img: "cards/anandu.jpeg" },
-  { id: 26, name: "ansil", position: "Defender", basePrice: 100, img: "cards/ansil.jpeg" },
-  { id: 27, name: "Anjad kt", position: "Striker / Midfielder", basePrice: 100, img: "cards/anjad.jpeg" },
-  { id: 28, name: "Althaf", position: "Striker / Midfielder", basePrice: 100, img: "cards/althaf.jpeg" }
+  { id: 16, name: "Shamil", position: "Defender", basePrice: 50, img: "cards/shamil.jpeg" },
+  
+  { id: 2, name: "Moideen fahad", position: "Defender", basePrice: 50, img: "cards/moideen.jpeg" },
+  { id: 3, name: "adhil ek", position: "Striker / Midfielder", basePrice: 50, img: "cards/adhil EK.jpeg" },
+  { id: 4, name: "Ajal", position: "Striker / Midfielder", basePrice: 50, img: "cards/ajal.jpeg" },
+  { id: 5, name: "Rinshad", position: "Defender", basePrice: 50, img: "cards/rinshad.jpeg" },
+  { id: 6, name: "muhammed yasar", position: "Defender", basePrice: 50, img: "cards/yasar.jpeg" },
+  { id: 7, name: "Anshif", position: "Striker / Midfielder", basePrice: 50, img: "cards/anshif.jpeg" },
+  { id: 8, name: "sinan", position: "Striker / Midfielder", basePrice: 50, img: "cards/sinan.jpeg" },
+  { id: 9, name: "dilshad", position: "Defender", basePrice: 50, img: "cards/dilshad.jpeg" },
+  { id: 10, name: "Arshad", position: "Striker / Midfielder", basePrice: 50, img: "cards/arshad.jpeg" },
+  { id: 12, name: "Muhammed Shibil", position: "Striker / Midfielder", basePrice: 50, img: "cards/shibil.jpeg" },
+  { id: 13, name: "Adhil", position: "Defender", basePrice: 50, img: "cards/adhil.jpeg" },
+  { id: 1, name: "Muhammed Nabeel", position: "Defender", basePrice: 50, img: "cards/nabeel.jpeg" },
+  { id: 25, name: "Anandhu", position: "Striker / Midfielder", basePrice: 50, img: "cards/anandu.jpeg" },
+  { id: 14, name: "Muhammed Nafih", position: "Defender", basePrice: 50, img: "cards/nafih.jpeg" },
+  { id: 15, name: "ridhan km", position: "Striker / Midfielder", basePrice: 50, img: "cards/ridhan.jpeg" },
+  { id: 17, name: "jasil", position: "Striker / Midfielder", basePrice: 50, img: "cards/jasil.jpeg" },
+  { id: 18, name: "Mohammed Shibili M", position: "Defender", basePrice: 50, img: "cards/shibil M.jpeg" },
+  { id: 19, name: "Jifu jifrin", position: "Striker / Midfielder", basePrice: 50, img: "cards/jifrin.jpeg" },
+  { id: 20, name: "Sharath sree", position: "Striker / Midfielder", basePrice: 50, img: "cards/sharath.jpeg" },
+  { id: 22, name: "Muhammed Sinan A", position: "Goal Keeper", basePrice: 50, img: "cards/sinan_goal.jpeg" },
+  { id: 24, name: "Fibin", position: "Striker / Midfielder", basePrice: 50, img: "cards/fibin.jpeg" },
+  
+  { id: 26, name: "ansil", position: "Defender", basePrice: 50, img: "cards/ansil.jpeg" },
+  { id: 27, name: "Anjad kt", position: "Striker / Midfielder", basePrice: 50, img: "cards/anjad.jpeg" },
+  { id: 28, name: "Althaf", position: "Striker / Midfielder", basePrice: 50, img: "cards/althaf.jpeg" }
 ];
 
 function playWinTone() {
@@ -107,7 +109,7 @@ export default function App() {
     });
     setHighestBid(amt);
     setHighestBidder(teamIdx);
-    setTimer(20); // Start timer on first bid
+    setTimer(30); // Start timer on first bid
   }
 
   function finalizeRound() {
